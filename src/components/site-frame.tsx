@@ -12,7 +12,7 @@ export function SiteFrame({ children }: { children: ReactNode }) {
               A
             </span>
             <span className="min-w-0">
-              <span className="block font-display text-lg leading-none">Ahza Academy</span>
+              <span className="block font-display text-lg leading-none">Cryptic Freedom Academy</span>
               <span className="block text-xs text-brass">A Cryptic Freedom company</span>
             </span>
           </Link>
@@ -24,7 +24,7 @@ export function SiteFrame({ children }: { children: ReactNode }) {
       </main>
       <footer className="border-t border-line">
         <div className="mx-auto max-w-6xl px-4 py-8 pb-16 text-sm text-muted sm:px-6">
-          <p className="font-display text-lg text-fg">Ahza Academy</p>
+          <p className="font-display text-lg text-fg">Cryptic Freedom Academy</p>
           <p className="mt-1 max-w-xl">
             AirBase of trust. The figures are what Coinbase reported. It does not invent a profit.
           </p>
