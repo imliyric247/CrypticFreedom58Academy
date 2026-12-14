@@ -4,7 +4,7 @@ import { SiteFrame } from "@/components/site-frame";
 
 export const Route = createFileRoute("/")({
   head: () => ({
-    meta: [{ title: "AirBase of trust · Ahza Academy" }],
+    meta: [{ title: "AirBase of trust · Cryptic Freedom Academy" }],
   }),
   component: Home,
 });

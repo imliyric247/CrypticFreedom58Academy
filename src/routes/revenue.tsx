@@ -12,7 +12,7 @@ export const Route = createFileRoute("/revenue")({
     return { program: "all" };
   },
   head: () => ({
-    meta: [{ title: "AirBase of trust · Ahza Academy" }],
+    meta: [{ title: "AirBase of trust · Cryptic Freedom Academy" }],
   }),
   component: RevenuePage,
 });

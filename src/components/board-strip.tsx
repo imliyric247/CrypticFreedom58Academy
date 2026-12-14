@@ -210,7 +210,7 @@ export function BoardStrip() {
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-8 sm:px-6 sm:py-12">
-      <p className="text-sm text-brass">Ahza Academy · AirBase of trust</p>
+      <p className="text-sm text-brass">Cryptic Freedom Academy · AirBase of trust</p>
       <h1 className="mt-2 max-w-3xl text-4xl sm:text-5xl">AirBase of trust</h1>
       <p className="mt-4 max-w-2xl text-muted">
         The numbers come from the connected Coinbase account, and only from there. Nothing is
