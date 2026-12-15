@@ -1,5 +1,5 @@
 export const PILLARS = [
-  "AirBase reads Coinbase only. Solana stays off.",
+  "AirBase reads Coinbase only.",
   "No modeled number. A missing line stays missing.",
   "No trade without a setup the tape already shows.",
   "Do not risk more than the market is offering.",
