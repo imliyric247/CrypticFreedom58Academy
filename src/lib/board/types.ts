@@ -1,12 +1,3 @@
-export type SolWallet = {
-  id: string;
-  label: string;
-  address: string;
-  lamports: number | null;
-  sol: string | null;
-  error: string | null;
-};
-
 export type MoneyLine = {
   value: string;
   currency: string;

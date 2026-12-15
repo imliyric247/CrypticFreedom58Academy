@@ -535,7 +535,7 @@ export function BoardStrip() {
               realized P&L.
             </li>
             <li>
-              The Trade Blade history CSV. It lived on a private Railway volume retired December 1,
+              The Trade Blade history CSV. It lived on a private host volume retired December 1,
               2026, and it is not in the repository.
             </li>
           </ul>
